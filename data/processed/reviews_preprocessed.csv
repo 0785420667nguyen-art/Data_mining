@@ -1,0 +1,241 @@
+﻿text,sentiment,language,aspect,source,created_at,review_id,text_cleaned,text_no_punct,detected_language,text_length,word_count
+This movie is absolutely amazing! Best film I've seen this year.,positive,en,overall,extended_dataset,2026-04-04 23:53:20,1,This movie is absolutely amazing! Best film I ve seen this year.,This movie is absolutely amazing Best film I ve seen this year,en,64,12
+Great acting and wonderful storyline. Highly recommended!,positive,en,acting,extended_dataset,2026-04-04 23:53:20,2,Great acting and wonderful storyline. Highly recommended!,Great acting and wonderful storyline Highly recommended,en,57,7
+The cinematography is breathtaking. Every scene is a masterpiece.,positive,en,cinematography,extended_dataset,2026-04-04 23:53:20,3,The cinematography is breathtaking. Every scene is a masterpiece.,The cinematography is breathtaking Every scene is a masterpiece,en,65,9
+Outstanding performance by the lead actor. Oscar-worthy!,positive,en,acting,extended_dataset,2026-04-04 23:53:20,4,Outstanding performance by the lead actor. Oscar-worthy!,Outstanding performance by the lead actor Oscar worthy,en,56,7
+The plot keeps you on the edge of your seat. Brilliant!,positive,en,plot,extended_dataset,2026-04-04 23:53:20,5,The plot keeps you on the edge of your seat. Brilliant!,The plot keeps you on the edge of your seat Brilliant,en,55,11
+Beautiful soundtrack that perfectly complements the story.,positive,en,music,extended_dataset,2026-04-04 23:53:20,6,Beautiful soundtrack that perfectly complements the story.,Beautiful soundtrack that perfectly complements the story,en,58,7
+The special effects are mind-blowing. Worth watching in IMAX.,positive,en,effects,extended_dataset,2026-04-04 23:53:20,7,The special effects are mind-blowing. Worth watching in IMAX.,The special effects are mind blowing Worth watching in IMAX,en,61,9
+A touching story that will make you cry. Emotional masterpiece.,positive,en,story,extended_dataset,2026-04-04 23:53:20,8,A touching story that will make you cry. Emotional masterpiece.,A touching story that will make you cry Emotional masterpiece,en,63,10
+Perfect blend of action and drama. Never gets boring.,positive,en,overall,extended_dataset,2026-04-04 23:53:20,9,Perfect blend of action and drama. Never gets boring.,Perfect blend of action and drama Never gets boring,en,53,9
+The director did an excellent job. Every detail is perfect.,positive,en,direction,extended_dataset,2026-04-04 23:53:20,10,The director did an excellent job. Every detail is perfect.,The director did an excellent job Every detail is perfect,en,59,10
+Terrible movie. Waste of time and money.,negative,en,overall,extended_dataset,2026-04-04 23:53:20,11,Terrible movie. Waste of time and money.,Terrible movie Waste of time and money,en,40,7
+The plot was confusing and the acting was poor.,negative,en,plot,extended_dataset,2026-04-04 23:53:20,12,The plot was confusing and the acting was poor.,The plot was confusing and the acting was poor,en,47,9
+Boring storyline. I almost fell asleep.,negative,en,story,extended_dataset,2026-04-04 23:53:20,13,Boring storyline. I almost fell asleep.,Boring storyline I almost fell asleep,en,39,6
+The acting is wooden and unconvincing.,negative,en,acting,extended_dataset,2026-04-04 23:53:20,14,The acting is wooden and unconvincing.,The acting is wooden and unconvincing,en,38,6
+Predictable plot with no surprises. Very disappointing.,negative,en,plot,extended_dataset,2026-04-04 23:53:20,15,Predictable plot with no surprises. Very disappointing.,Predictable plot with no surprises Very disappointing,en,55,7
+Poor special effects that look cheap and fake.,negative,en,effects,extended_dataset,2026-04-04 23:53:20,16,Poor special effects that look cheap and fake.,Poor special effects that look cheap and fake,en,46,8
+The dialogue is cringeworthy. Badly written script.,negative,en,script,extended_dataset,2026-04-04 23:53:20,17,The dialogue is cringeworthy. Badly written script.,The dialogue is cringeworthy Badly written script,en,51,7
+Too long and dragging. Should have been 30 minutes shorter.,negative,en,pacing,extended_dataset,2026-04-04 23:53:20,18,Too long and dragging. Should have been 30 minutes shorter.,Too long and dragging Should have been 30 minutes shorter,en,59,10
+The ending ruined everything. What a letdown!,negative,en,story,extended_dataset,2026-04-04 23:53:20,19,The ending ruined everything. What a letdown!,The ending ruined everything What a letdown,en,45,7
+Overrated movie. Don't believe the hype.,negative,en,overall,extended_dataset,2026-04-04 23:53:20,20,Overrated movie. Don t believe the hype.,Overrated movie Don t believe the hype,en,40,7
+"It was okay, nothing special but not bad either.",neutral,en,overall,extended_dataset,2026-04-04 23:53:20,21,"It was okay, nothing special but not bad either.",It was okay nothing special but not bad either,en,48,9
+Average movie with some good moments and some bad ones.,neutral,en,overall,extended_dataset,2026-04-04 23:53:20,22,Average movie with some good moments and some bad ones.,Average movie with some good moments and some bad ones,en,55,10
+Decent acting but the story could have been better.,neutral,en,mixed,extended_dataset,2026-04-04 23:53:20,23,Decent acting but the story could have been better.,Decent acting but the story could have been better,en,51,9
+"Not the best, not the worst. Just mediocre.",neutral,en,overall,extended_dataset,2026-04-04 23:53:20,24,"Not the best, not the worst. Just mediocre.",Not the best not the worst Just mediocre,en,43,8
+"Some parts were interesting, others were boring.",neutral,en,mixed,extended_dataset,2026-04-04 23:53:20,25,"Some parts were interesting, others were boring.",Some parts were interesting others were boring,en,48,7
+"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,26,"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",Phim hay quá Diễn xuất tuyệt vời kịch bản hấp dẫn,vi,52,11
+"Bộ phim xuất sắc, đáng xem nhất năm nay.",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,27,"Bộ phim xuất sắc, đáng xem nhất năm nay.",Bộ phim xuất sắc đáng xem nhất năm nay,vi,40,9
+"Diễn viên chính diễn rất hay, cảm xúc chân thật.",positive,vi,acting,extended_dataset,2026-04-04 23:53:20,28,"Diễn viên chính diễn rất hay, cảm xúc chân thật.",Diễn viên chính diễn rất hay cảm xúc chân thật,vi,48,10
+"Cốt truyện hấp dẫn, không thể rời mắt khỏi màn hình.",positive,vi,plot,extended_dataset,2026-04-04 23:53:20,29,"Cốt truyện hấp dẫn, không thể rời mắt khỏi màn hình.",Cốt truyện hấp dẫn không thể rời mắt khỏi màn hình,vi,52,11
+"Hình ảnh đẹp mắt, âm nhạc hay, đáng xem.",positive,vi,cinematography,extended_dataset,2026-04-04 23:53:20,30,"Hình ảnh đẹp mắt, âm nhạc hay, đáng xem.",Hình ảnh đẹp mắt âm nhạc hay đáng xem,vi,40,9
+"Phim cảm động, xem xong muốn xem lại.",positive,vi,story,extended_dataset,2026-04-04 23:53:20,31,"Phim cảm động, xem xong muốn xem lại.",Phim cảm động xem xong muốn xem lại,vi,37,8
+"Kỹ xảo đỉnh cao, không thua phim Hollywood.",positive,vi,effects,extended_dataset,2026-04-04 23:53:20,32,"Kỹ xảo đỉnh cao, không thua phim Hollywood.",Kỹ xảo đỉnh cao không thua phim Hollywood,vi,43,8
+"Đạo diễn tài năng, mỗi cảnh quay đều ý nghĩa.",positive,vi,direction,extended_dataset,2026-04-04 23:53:20,33,"Đạo diễn tài năng, mỗi cảnh quay đều ý nghĩa.",Đạo diễn tài năng mỗi cảnh quay đều ý nghĩa,vi,45,10
+"Phim hay, diễn viên đẹp, nội dung ý nghĩa.",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,34,"Phim hay, diễn viên đẹp, nội dung ý nghĩa.",Phim hay diễn viên đẹp nội dung ý nghĩa,vi,42,9
+"Một kiệt tác điện ảnh, phải xem!",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,35,"Một kiệt tác điện ảnh, phải xem!",Một kiệt tác điện ảnh phải xem,vi,32,7
+"Phim dở tệ, lãng phí tiền và thời gian.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,36,"Phim dở tệ, lãng phí tiền và thời gian.",Phim dở tệ lãng phí tiền và thời gian,vi,39,9
+"Nội dung nhàm chán, diễn xuất kém.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,37,"Nội dung nhàm chán, diễn xuất kém.",Nội dung nhàm chán diễn xuất kém,vi,34,7
+"Cốt truyện vô lý, không hợp lý chút nào.",negative,vi,plot,extended_dataset,2026-04-04 23:53:20,38,"Cốt truyện vô lý, không hợp lý chút nào.",Cốt truyện vô lý không hợp lý chút nào,vi,40,9
+"Diễn viên diễn như đọc thoại, không có cảm xúc.",negative,vi,acting,extended_dataset,2026-04-04 23:53:20,39,"Diễn viên diễn như đọc thoại, không có cảm xúc.",Diễn viên diễn như đọc thoại không có cảm xúc,vi,47,10
+"Phim kéo dài, nhàm chán, muốn tua nhanh.",negative,vi,pacing,extended_dataset,2026-04-04 23:53:20,40,"Phim kéo dài, nhàm chán, muốn tua nhanh.",Phim kéo dài nhàm chán muốn tua nhanh,vi,40,8
+"Kỹ xảo kém, trông giả tạo.",negative,vi,effects,extended_dataset,2026-04-04 23:53:20,41,"Kỹ xảo kém, trông giả tạo.",Kỹ xảo kém trông giả tạo,vi,26,6
+"Kịch bản tệ, thoại lời quá sến.",negative,vi,script,extended_dataset,2026-04-04 23:53:20,42,"Kịch bản tệ, thoại lời quá sến.",Kịch bản tệ thoại lời quá sến,vi,31,7
+"Phim quá tệ, không nên xem.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,43,"Phim quá tệ, không nên xem.",Phim quá tệ không nên xem,vi,27,6
+"Đánh giá cao quá mức, thực tế rất dở.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,44,"Đánh giá cao quá mức, thực tế rất dở.",Đánh giá cao quá mức thực tế rất dở,vi,37,9
+"Cái kết tệ hại, phá hỏng cả bộ phim.",negative,vi,story,extended_dataset,2026-04-04 23:53:20,45,"Cái kết tệ hại, phá hỏng cả bộ phim.",Cái kết tệ hại phá hỏng cả bộ phim,vi,36,9
+"Phim bình thường, không có gì đặc biệt.",neutral,vi,overall,extended_dataset,2026-04-04 23:53:20,46,"Phim bình thường, không có gì đặc biệt.",Phim bình thường không có gì đặc biệt,vi,39,8
+"Xem được, có vài cảnh hay nhưng tổng thể tạm ổn.",neutral,vi,overall,extended_dataset,2026-04-04 23:53:20,47,"Xem được, có vài cảnh hay nhưng tổng thể tạm ổn.",Xem được có vài cảnh hay nhưng tổng thể tạm ổn,vi,48,11
+Diễn xuất tốt nhưng cốt truyện hơi yếu.,neutral,vi,mixed,extended_dataset,2026-04-04 23:53:20,48,Diễn xuất tốt nhưng cốt truyện hơi yếu.,Diễn xuất tốt nhưng cốt truyện hơi yếu,vi,39,8
+Không hay lắm nhưng cũng không quá tệ.,neutral,vi,overall,extended_dataset,2026-04-04 23:53:20,49,Không hay lắm nhưng cũng không quá tệ.,Không hay lắm nhưng cũng không quá tệ,vi,38,8
+"Một số phần hay, một số phần nhàm.",neutral,vi,mixed,extended_dataset,2026-04-04 23:53:20,50,"Một số phần hay, một số phần nhàm.",Một số phần hay một số phần nhàm,vi,34,8
+Film magnifique! Les acteurs sont excellents.,positive,fr,acting,extended_dataset,2026-04-04 23:53:20,51,Film magnifique! Les acteurs sont excellents.,Film magnifique Les acteurs sont excellents,fr,45,6
+Un chef-d'œuvre du cinéma moderne.,positive,fr,overall,extended_dataset,2026-04-04 23:53:20,52,Un chef-d uvre du cinéma moderne.,Un chef d uvre du cinéma moderne,fr,33,6
+Scénario brillant et réalisation impeccable.,positive,fr,script,extended_dataset,2026-04-04 23:53:20,53,Scénario brillant et réalisation impeccable.,Scénario brillant et réalisation impeccable,fr,44,5
+Les effets spéciaux sont spectaculaires.,positive,fr,effects,extended_dataset,2026-04-04 23:53:20,54,Les effets spéciaux sont spectaculaires.,Les effets spéciaux sont spectaculaires,fr,40,5
+Une histoire touchante qui fait pleurer.,positive,fr,story,extended_dataset,2026-04-04 23:53:20,55,Une histoire touchante qui fait pleurer.,Une histoire touchante qui fait pleurer,fr,40,6
+"La photographie est sublime, chaque plan est parfait.",positive,fr,cinematography,extended_dataset,2026-04-04 23:53:20,56,"La photographie est sublime, chaque plan est parfait.",La photographie est sublime chaque plan est parfait,fr,53,8
+Performance exceptionnelle de l'acteur principal.,positive,fr,acting,extended_dataset,2026-04-04 23:53:20,57,Performance exceptionnelle de l acteur principal.,Performance exceptionnelle de l acteur principal,fr,49,6
+Un film captivant du début à la fin.,positive,fr,overall,extended_dataset,2026-04-04 23:53:20,58,Un film captivant du début à la fin.,Un film captivant du début à la fin,fr,36,8
+La bande sonore est magnifique.,positive,fr,music,extended_dataset,2026-04-04 23:53:20,59,La bande sonore est magnifique.,La bande sonore est magnifique,fr,31,5
+Le meilleur film de l'année sans aucun doute.,positive,fr,overall,extended_dataset,2026-04-04 23:53:20,60,Le meilleur film de l année sans aucun doute.,Le meilleur film de l année sans aucun doute,fr,45,9
+"Film terrible, je ne recommande pas.",negative,fr,overall,extended_dataset,2026-04-04 23:53:20,61,"Film terrible, je ne recommande pas.",Film terrible je ne recommande pas,fr,36,6
+Scénario ennuyeux et prévisible.,negative,fr,plot,extended_dataset,2026-04-04 23:53:20,62,Scénario ennuyeux et prévisible.,Scénario ennuyeux et prévisible,fr,32,4
+"Les acteurs jouent mal, aucune émotion.",negative,fr,acting,extended_dataset,2026-04-04 23:53:20,63,"Les acteurs jouent mal, aucune émotion.",Les acteurs jouent mal aucune émotion,fr,39,6
+Trop long et ennuyeux. J'ai failli m'endormir.,negative,fr,pacing,extended_dataset,2026-04-04 23:53:20,64,Trop long et ennuyeux. J ai failli m endormir.,Trop long et ennuyeux J ai failli m endormir,fr,46,9
+Les effets spéciaux sont médiocres.,negative,fr,effects,extended_dataset,2026-04-04 23:53:20,65,Les effets spéciaux sont médiocres.,Les effets spéciaux sont médiocres,fr,35,5
+Une déception totale. Perte de temps.,negative,fr,overall,extended_dataset,2026-04-04 23:53:20,66,Une déception totale. Perte de temps.,Une déception totale Perte de temps,fr,37,6
+Le dialogue est mauvais et peu naturel.,negative,fr,script,extended_dataset,2026-04-04 23:53:20,67,Le dialogue est mauvais et peu naturel.,Le dialogue est mauvais et peu naturel,fr,39,7
+"Film surévalué, pas à la hauteur des attentes.",negative,fr,overall,extended_dataset,2026-04-04 23:53:20,68,"Film surévalué, pas à la hauteur des attentes.",Film surévalué pas à la hauteur des attentes,fr,46,8
+La fin gâche tout le film.,negative,fr,story,extended_dataset,2026-04-04 23:53:20,69,La fin gâche tout le film.,La fin gâche tout le film,fr,26,6
+Scénario confus et mal écrit.,negative,fr,script,extended_dataset,2026-04-04 23:53:20,70,Scénario confus et mal écrit.,Scénario confus et mal écrit,fr,29,5
+"C'était correct, rien d'extraordinaire.",neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,71,"C était correct, rien d extraordinaire.",C était correct rien d extraordinaire,fr,39,6
+Film moyen avec quelques bons moments.,neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,72,Film moyen avec quelques bons moments.,Film moyen avec quelques bons moments,fr,38,6
+Pas mal mais pas génial non plus.,neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,73,Pas mal mais pas génial non plus.,Pas mal mais pas génial non plus,fr,33,7
+"Certaines scènes sont bonnes, d'autres moins.",neutral,fr,mixed,extended_dataset,2026-04-04 23:53:20,74,"Certaines scènes sont bonnes, d autres moins.",Certaines scènes sont bonnes d autres moins,fr,45,7
+Un film correct sans plus.,neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,75,Un film correct sans plus.,Un film correct sans plus,fr,26,5
+¡Película increíble! La mejor del año.,positive,es,overall,extended_dataset,2026-04-04 23:53:20,76,Película increíble! La mejor del año.,Película increíble La mejor del año,es,37,6
+Actuación brillante y historia fascinante.,positive,es,acting,extended_dataset,2026-04-04 23:53:20,77,Actuación brillante y historia fascinante.,Actuación brillante y historia fascinante,es,42,5
+Los efectos especiales son impresionantes.,positive,es,effects,extended_dataset,2026-04-04 23:53:20,78,Los efectos especiales son impresionantes.,Los efectos especiales son impresionantes,es,42,5
+Una obra maestra del cine contemporáneo.,positive,es,overall,extended_dataset,2026-04-04 23:53:20,79,Una obra maestra del cine contemporáneo.,Una obra maestra del cine contemporáneo,es,40,6
+"La fotografía es hermosa, cada escena es arte.",positive,es,cinematography,extended_dataset,2026-04-04 23:53:20,80,"La fotografía es hermosa, cada escena es arte.",La fotografía es hermosa cada escena es arte,es,46,8
+Historia emotiva que te hace llorar.,positive,es,story,extended_dataset,2026-04-04 23:53:20,81,Historia emotiva que te hace llorar.,Historia emotiva que te hace llorar,es,36,6
+"El guión es perfecto, diálogos naturales.",positive,es,script,extended_dataset,2026-04-04 23:53:20,82,"El guión es perfecto, diálogos naturales.",El guión es perfecto diálogos naturales,es,41,6
+Actuación excepcional del protagonista.,positive,es,acting,extended_dataset,2026-04-04 23:53:20,83,Actuación excepcional del protagonista.,Actuación excepcional del protagonista,es,39,4
+Una película que no te puedes perder.,positive,es,overall,extended_dataset,2026-04-04 23:53:20,84,Una película que no te puedes perder.,Una película que no te puedes perder,es,37,7
+La banda sonora es maravillosa.,positive,es,music,extended_dataset,2026-04-04 23:53:20,85,La banda sonora es maravillosa.,La banda sonora es maravillosa,es,31,5
+"Película horrible, no la recomiendo.",negative,es,overall,extended_dataset,2026-04-04 23:53:20,86,"Película horrible, no la recomiendo.",Película horrible no la recomiendo,es,36,5
+Aburrida y mal actuada.,negative,es,overall,extended_dataset,2026-04-04 23:53:20,87,Aburrida y mal actuada.,Aburrida y mal actuada,es,23,4
+El guión es predecible y sin originalidad.,negative,es,script,extended_dataset,2026-04-04 23:53:20,88,El guión es predecible y sin originalidad.,El guión es predecible y sin originalidad,es,42,7
+"Los actores actúan muy mal, sin emoción.",negative,es,acting,extended_dataset,2026-04-04 23:53:20,89,"Los actores actúan muy mal, sin emoción.",Los actores actúan muy mal sin emoción,es,40,7
+Demasiado larga y aburrida.,negative,es,pacing,extended_dataset,2026-04-04 23:53:20,90,Demasiado larga y aburrida.,Demasiado larga y aburrida,es,27,4
+Los efectos especiales son baratos y falsos.,negative,es,effects,extended_dataset,2026-04-04 23:53:20,91,Los efectos especiales son baratos y falsos.,Los efectos especiales son baratos y falsos,es,44,7
+Una decepción total. Pérdida de tiempo.,negative,es,overall,extended_dataset,2026-04-04 23:53:20,92,Una decepción total. Pérdida de tiempo.,Una decepción total Pérdida de tiempo,es,39,6
+El final arruina toda la película.,negative,es,story,extended_dataset,2026-04-04 23:53:20,93,El final arruina toda la película.,El final arruina toda la película,es,34,6
+"Película sobrevalorada, no vale la pena.",negative,es,overall,extended_dataset,2026-04-04 23:53:20,94,"Película sobrevalorada, no vale la pena.",Película sobrevalorada no vale la pena,es,40,6
+Trama confusa y mal desarrollada.,negative,es,plot,extended_dataset,2026-04-04 23:53:20,95,Trama confusa y mal desarrollada.,Trama confusa y mal desarrollada,es,33,5
+"Estuvo bien, nada especial.",neutral,es,overall,extended_dataset,2026-04-04 23:53:20,96,"Estuvo bien, nada especial.",Estuvo bien nada especial,es,27,4
+Película promedio con algunos momentos buenos.,neutral,es,overall,extended_dataset,2026-04-04 23:53:20,97,Película promedio con algunos momentos buenos.,Película promedio con algunos momentos buenos,es,46,6
+"Ni buena ni mala, simplemente normal.",neutral,es,overall,extended_dataset,2026-04-04 23:53:20,98,"Ni buena ni mala, simplemente normal.",Ni buena ni mala simplemente normal,it,37,6
+"Algunas partes son buenas, otras no tanto.",neutral,es,mixed,extended_dataset,2026-04-04 23:53:20,99,"Algunas partes son buenas, otras no tanto.",Algunas partes son buenas otras no tanto,es,42,7
+Una película correcta sin más.,neutral,es,overall,extended_dataset,2026-04-04 23:53:20,100,Una película correcta sin más.,Una película correcta sin más,es,30,5
+This movie is absolutely amazing! Best film I've seen this year.,positive,en,,sample_data,2026-04-04 23:48:37,101,This movie is absolutely amazing! Best film I ve seen this year.,This movie is absolutely amazing Best film I ve seen this year,en,64,12
+Great acting and wonderful storyline. Highly recommended!,positive,en,,sample_data,2026-04-04 23:48:37,102,Great acting and wonderful storyline. Highly recommended!,Great acting and wonderful storyline Highly recommended,en,57,7
+Terrible movie. Waste of time and money.,negative,en,,sample_data,2026-04-04 23:48:37,103,Terrible movie. Waste of time and money.,Terrible movie Waste of time and money,en,40,7
+The plot was confusing and the acting was poor.,negative,en,,sample_data,2026-04-04 23:48:37,104,The plot was confusing and the acting was poor.,The plot was confusing and the acting was poor,en,47,9
+"It was okay, nothing special but not bad either.",neutral,en,,sample_data,2026-04-04 23:48:37,105,"It was okay, nothing special but not bad either.",It was okay nothing special but not bad either,en,48,9
+"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",positive,vi,,sample_data,2026-04-04 23:48:37,106,"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",Phim hay quá Diễn xuất tuyệt vời kịch bản hấp dẫn,vi,52,11
+"Bộ phim xuất sắc, đáng xem nhất năm nay.",positive,vi,,sample_data,2026-04-04 23:48:37,107,"Bộ phim xuất sắc, đáng xem nhất năm nay.",Bộ phim xuất sắc đáng xem nhất năm nay,vi,40,9
+"Phim dở tệ, lãng phí tiền và thời gian.",negative,vi,,sample_data,2026-04-04 23:48:37,108,"Phim dở tệ, lãng phí tiền và thời gian.",Phim dở tệ lãng phí tiền và thời gian,vi,39,9
+"Nội dung nhàm chán, diễn xuất kém.",negative,vi,,sample_data,2026-04-04 23:48:37,109,"Nội dung nhàm chán, diễn xuất kém.",Nội dung nhàm chán diễn xuất kém,vi,34,7
+"Phim bình thường, không có gì đặc biệt.",neutral,vi,,sample_data,2026-04-04 23:48:37,110,"Phim bình thường, không có gì đặc biệt.",Phim bình thường không có gì đặc biệt,vi,39,8
+Film magnifique! Les acteurs sont excellents.,positive,fr,,sample_data,2026-04-04 23:48:37,111,Film magnifique! Les acteurs sont excellents.,Film magnifique Les acteurs sont excellents,fr,45,6
+Un chef-d'œuvre du cinéma moderne.,positive,fr,,sample_data,2026-04-04 23:48:37,112,Un chef-d uvre du cinéma moderne.,Un chef d uvre du cinéma moderne,fr,33,6
+"Film terrible, je ne recommande pas.",negative,fr,,sample_data,2026-04-04 23:48:37,113,"Film terrible, je ne recommande pas.",Film terrible je ne recommande pas,fr,36,6
+Scénario ennuyeux et prévisible.,negative,fr,,sample_data,2026-04-04 23:48:37,114,Scénario ennuyeux et prévisible.,Scénario ennuyeux et prévisible,fr,32,4
+"C'était correct, rien d'extraordinaire.",neutral,fr,,sample_data,2026-04-04 23:48:37,115,"C était correct, rien d extraordinaire.",C était correct rien d extraordinaire,fr,39,6
+¡Película increíble! La mejor del año.,positive,es,,sample_data,2026-04-04 23:48:37,116,Película increíble! La mejor del año.,Película increíble La mejor del año,es,37,6
+Actuación brillante y historia fascinante.,positive,es,,sample_data,2026-04-04 23:48:37,117,Actuación brillante y historia fascinante.,Actuación brillante y historia fascinante,es,42,5
+"Película horrible, no la recomiendo.",negative,es,,sample_data,2026-04-04 23:48:37,118,"Película horrible, no la recomiendo.",Película horrible no la recomiendo,es,36,5
+Aburrida y mal actuada.,negative,es,,sample_data,2026-04-04 23:48:37,119,Aburrida y mal actuada.,Aburrida y mal actuada,es,23,4
+"Estuvo bien, nada especial.",neutral,es,,sample_data,2026-04-04 23:48:37,120,"Estuvo bien, nada especial.",Estuvo bien nada especial,es,27,4
+This movie is absolutely amazing! Best film I've seen this year.,positive,en,overall,extended_dataset,2026-04-04 23:53:20,121,This movie is absolutely amazing! Best film I ve seen this year.,This movie is absolutely amazing Best film I ve seen this year,en,64,12
+Great acting and wonderful storyline. Highly recommended!,positive,en,acting,extended_dataset,2026-04-04 23:53:20,122,Great acting and wonderful storyline. Highly recommended!,Great acting and wonderful storyline Highly recommended,en,57,7
+The cinematography is breathtaking. Every scene is a masterpiece.,positive,en,cinematography,extended_dataset,2026-04-04 23:53:20,123,The cinematography is breathtaking. Every scene is a masterpiece.,The cinematography is breathtaking Every scene is a masterpiece,en,65,9
+Outstanding performance by the lead actor. Oscar-worthy!,positive,en,acting,extended_dataset,2026-04-04 23:53:20,124,Outstanding performance by the lead actor. Oscar-worthy!,Outstanding performance by the lead actor Oscar worthy,en,56,7
+The plot keeps you on the edge of your seat. Brilliant!,positive,en,plot,extended_dataset,2026-04-04 23:53:20,125,The plot keeps you on the edge of your seat. Brilliant!,The plot keeps you on the edge of your seat Brilliant,en,55,11
+Beautiful soundtrack that perfectly complements the story.,positive,en,music,extended_dataset,2026-04-04 23:53:20,126,Beautiful soundtrack that perfectly complements the story.,Beautiful soundtrack that perfectly complements the story,en,58,7
+The special effects are mind-blowing. Worth watching in IMAX.,positive,en,effects,extended_dataset,2026-04-04 23:53:20,127,The special effects are mind-blowing. Worth watching in IMAX.,The special effects are mind blowing Worth watching in IMAX,en,61,9
+A touching story that will make you cry. Emotional masterpiece.,positive,en,story,extended_dataset,2026-04-04 23:53:20,128,A touching story that will make you cry. Emotional masterpiece.,A touching story that will make you cry Emotional masterpiece,en,63,10
+Perfect blend of action and drama. Never gets boring.,positive,en,overall,extended_dataset,2026-04-04 23:53:20,129,Perfect blend of action and drama. Never gets boring.,Perfect blend of action and drama Never gets boring,en,53,9
+The director did an excellent job. Every detail is perfect.,positive,en,direction,extended_dataset,2026-04-04 23:53:20,130,The director did an excellent job. Every detail is perfect.,The director did an excellent job Every detail is perfect,en,59,10
+Terrible movie. Waste of time and money.,negative,en,overall,extended_dataset,2026-04-04 23:53:20,131,Terrible movie. Waste of time and money.,Terrible movie Waste of time and money,en,40,7
+The plot was confusing and the acting was poor.,negative,en,plot,extended_dataset,2026-04-04 23:53:20,132,The plot was confusing and the acting was poor.,The plot was confusing and the acting was poor,en,47,9
+Boring storyline. I almost fell asleep.,negative,en,story,extended_dataset,2026-04-04 23:53:20,133,Boring storyline. I almost fell asleep.,Boring storyline I almost fell asleep,en,39,6
+The acting is wooden and unconvincing.,negative,en,acting,extended_dataset,2026-04-04 23:53:20,134,The acting is wooden and unconvincing.,The acting is wooden and unconvincing,en,38,6
+Predictable plot with no surprises. Very disappointing.,negative,en,plot,extended_dataset,2026-04-04 23:53:20,135,Predictable plot with no surprises. Very disappointing.,Predictable plot with no surprises Very disappointing,en,55,7
+Poor special effects that look cheap and fake.,negative,en,effects,extended_dataset,2026-04-04 23:53:20,136,Poor special effects that look cheap and fake.,Poor special effects that look cheap and fake,en,46,8
+The dialogue is cringeworthy. Badly written script.,negative,en,script,extended_dataset,2026-04-04 23:53:20,137,The dialogue is cringeworthy. Badly written script.,The dialogue is cringeworthy Badly written script,en,51,7
+Too long and dragging. Should have been 30 minutes shorter.,negative,en,pacing,extended_dataset,2026-04-04 23:53:20,138,Too long and dragging. Should have been 30 minutes shorter.,Too long and dragging Should have been 30 minutes shorter,en,59,10
+The ending ruined everything. What a letdown!,negative,en,story,extended_dataset,2026-04-04 23:53:20,139,The ending ruined everything. What a letdown!,The ending ruined everything What a letdown,en,45,7
+Overrated movie. Don't believe the hype.,negative,en,overall,extended_dataset,2026-04-04 23:53:20,140,Overrated movie. Don t believe the hype.,Overrated movie Don t believe the hype,en,40,7
+"It was okay, nothing special but not bad either.",neutral,en,overall,extended_dataset,2026-04-04 23:53:20,141,"It was okay, nothing special but not bad either.",It was okay nothing special but not bad either,en,48,9
+Average movie with some good moments and some bad ones.,neutral,en,overall,extended_dataset,2026-04-04 23:53:20,142,Average movie with some good moments and some bad ones.,Average movie with some good moments and some bad ones,en,55,10
+Decent acting but the story could have been better.,neutral,en,mixed,extended_dataset,2026-04-04 23:53:20,143,Decent acting but the story could have been better.,Decent acting but the story could have been better,en,51,9
+"Not the best, not the worst. Just mediocre.",neutral,en,overall,extended_dataset,2026-04-04 23:53:20,144,"Not the best, not the worst. Just mediocre.",Not the best not the worst Just mediocre,en,43,8
+"Some parts were interesting, others were boring.",neutral,en,mixed,extended_dataset,2026-04-04 23:53:20,145,"Some parts were interesting, others were boring.",Some parts were interesting others were boring,en,48,7
+"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,146,"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",Phim hay quá Diễn xuất tuyệt vời kịch bản hấp dẫn,vi,52,11
+"Bộ phim xuất sắc, đáng xem nhất năm nay.",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,147,"Bộ phim xuất sắc, đáng xem nhất năm nay.",Bộ phim xuất sắc đáng xem nhất năm nay,vi,40,9
+"Diễn viên chính diễn rất hay, cảm xúc chân thật.",positive,vi,acting,extended_dataset,2026-04-04 23:53:20,148,"Diễn viên chính diễn rất hay, cảm xúc chân thật.",Diễn viên chính diễn rất hay cảm xúc chân thật,vi,48,10
+"Cốt truyện hấp dẫn, không thể rời mắt khỏi màn hình.",positive,vi,plot,extended_dataset,2026-04-04 23:53:20,149,"Cốt truyện hấp dẫn, không thể rời mắt khỏi màn hình.",Cốt truyện hấp dẫn không thể rời mắt khỏi màn hình,vi,52,11
+"Hình ảnh đẹp mắt, âm nhạc hay, đáng xem.",positive,vi,cinematography,extended_dataset,2026-04-04 23:53:20,150,"Hình ảnh đẹp mắt, âm nhạc hay, đáng xem.",Hình ảnh đẹp mắt âm nhạc hay đáng xem,vi,40,9
+"Phim cảm động, xem xong muốn xem lại.",positive,vi,story,extended_dataset,2026-04-04 23:53:20,151,"Phim cảm động, xem xong muốn xem lại.",Phim cảm động xem xong muốn xem lại,vi,37,8
+"Kỹ xảo đỉnh cao, không thua phim Hollywood.",positive,vi,effects,extended_dataset,2026-04-04 23:53:20,152,"Kỹ xảo đỉnh cao, không thua phim Hollywood.",Kỹ xảo đỉnh cao không thua phim Hollywood,vi,43,8
+"Đạo diễn tài năng, mỗi cảnh quay đều ý nghĩa.",positive,vi,direction,extended_dataset,2026-04-04 23:53:20,153,"Đạo diễn tài năng, mỗi cảnh quay đều ý nghĩa.",Đạo diễn tài năng mỗi cảnh quay đều ý nghĩa,vi,45,10
+"Phim hay, diễn viên đẹp, nội dung ý nghĩa.",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,154,"Phim hay, diễn viên đẹp, nội dung ý nghĩa.",Phim hay diễn viên đẹp nội dung ý nghĩa,vi,42,9
+"Một kiệt tác điện ảnh, phải xem!",positive,vi,overall,extended_dataset,2026-04-04 23:53:20,155,"Một kiệt tác điện ảnh, phải xem!",Một kiệt tác điện ảnh phải xem,vi,32,7
+"Phim dở tệ, lãng phí tiền và thời gian.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,156,"Phim dở tệ, lãng phí tiền và thời gian.",Phim dở tệ lãng phí tiền và thời gian,vi,39,9
+"Nội dung nhàm chán, diễn xuất kém.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,157,"Nội dung nhàm chán, diễn xuất kém.",Nội dung nhàm chán diễn xuất kém,vi,34,7
+"Cốt truyện vô lý, không hợp lý chút nào.",negative,vi,plot,extended_dataset,2026-04-04 23:53:20,158,"Cốt truyện vô lý, không hợp lý chút nào.",Cốt truyện vô lý không hợp lý chút nào,vi,40,9
+"Diễn viên diễn như đọc thoại, không có cảm xúc.",negative,vi,acting,extended_dataset,2026-04-04 23:53:20,159,"Diễn viên diễn như đọc thoại, không có cảm xúc.",Diễn viên diễn như đọc thoại không có cảm xúc,vi,47,10
+"Phim kéo dài, nhàm chán, muốn tua nhanh.",negative,vi,pacing,extended_dataset,2026-04-04 23:53:20,160,"Phim kéo dài, nhàm chán, muốn tua nhanh.",Phim kéo dài nhàm chán muốn tua nhanh,vi,40,8
+"Kỹ xảo kém, trông giả tạo.",negative,vi,effects,extended_dataset,2026-04-04 23:53:20,161,"Kỹ xảo kém, trông giả tạo.",Kỹ xảo kém trông giả tạo,vi,26,6
+"Kịch bản tệ, thoại lời quá sến.",negative,vi,script,extended_dataset,2026-04-04 23:53:20,162,"Kịch bản tệ, thoại lời quá sến.",Kịch bản tệ thoại lời quá sến,vi,31,7
+"Phim quá tệ, không nên xem.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,163,"Phim quá tệ, không nên xem.",Phim quá tệ không nên xem,vi,27,6
+"Đánh giá cao quá mức, thực tế rất dở.",negative,vi,overall,extended_dataset,2026-04-04 23:53:20,164,"Đánh giá cao quá mức, thực tế rất dở.",Đánh giá cao quá mức thực tế rất dở,vi,37,9
+"Cái kết tệ hại, phá hỏng cả bộ phim.",negative,vi,story,extended_dataset,2026-04-04 23:53:20,165,"Cái kết tệ hại, phá hỏng cả bộ phim.",Cái kết tệ hại phá hỏng cả bộ phim,vi,36,9
+"Phim bình thường, không có gì đặc biệt.",neutral,vi,overall,extended_dataset,2026-04-04 23:53:20,166,"Phim bình thường, không có gì đặc biệt.",Phim bình thường không có gì đặc biệt,vi,39,8
+"Xem được, có vài cảnh hay nhưng tổng thể tạm ổn.",neutral,vi,overall,extended_dataset,2026-04-04 23:53:20,167,"Xem được, có vài cảnh hay nhưng tổng thể tạm ổn.",Xem được có vài cảnh hay nhưng tổng thể tạm ổn,vi,48,11
+Diễn xuất tốt nhưng cốt truyện hơi yếu.,neutral,vi,mixed,extended_dataset,2026-04-04 23:53:20,168,Diễn xuất tốt nhưng cốt truyện hơi yếu.,Diễn xuất tốt nhưng cốt truyện hơi yếu,vi,39,8
+Không hay lắm nhưng cũng không quá tệ.,neutral,vi,overall,extended_dataset,2026-04-04 23:53:20,169,Không hay lắm nhưng cũng không quá tệ.,Không hay lắm nhưng cũng không quá tệ,vi,38,8
+"Một số phần hay, một số phần nhàm.",neutral,vi,mixed,extended_dataset,2026-04-04 23:53:20,170,"Một số phần hay, một số phần nhàm.",Một số phần hay một số phần nhàm,vi,34,8
+Film magnifique! Les acteurs sont excellents.,positive,fr,acting,extended_dataset,2026-04-04 23:53:20,171,Film magnifique! Les acteurs sont excellents.,Film magnifique Les acteurs sont excellents,fr,45,6
+Un chef-d'œuvre du cinéma moderne.,positive,fr,overall,extended_dataset,2026-04-04 23:53:20,172,Un chef-d uvre du cinéma moderne.,Un chef d uvre du cinéma moderne,fr,33,6
+Scénario brillant et réalisation impeccable.,positive,fr,script,extended_dataset,2026-04-04 23:53:20,173,Scénario brillant et réalisation impeccable.,Scénario brillant et réalisation impeccable,fr,44,5
+Les effets spéciaux sont spectaculaires.,positive,fr,effects,extended_dataset,2026-04-04 23:53:20,174,Les effets spéciaux sont spectaculaires.,Les effets spéciaux sont spectaculaires,fr,40,5
+Une histoire touchante qui fait pleurer.,positive,fr,story,extended_dataset,2026-04-04 23:53:20,175,Une histoire touchante qui fait pleurer.,Une histoire touchante qui fait pleurer,fr,40,6
+"La photographie est sublime, chaque plan est parfait.",positive,fr,cinematography,extended_dataset,2026-04-04 23:53:20,176,"La photographie est sublime, chaque plan est parfait.",La photographie est sublime chaque plan est parfait,fr,53,8
+Performance exceptionnelle de l'acteur principal.,positive,fr,acting,extended_dataset,2026-04-04 23:53:20,177,Performance exceptionnelle de l acteur principal.,Performance exceptionnelle de l acteur principal,fr,49,6
+Un film captivant du début à la fin.,positive,fr,overall,extended_dataset,2026-04-04 23:53:20,178,Un film captivant du début à la fin.,Un film captivant du début à la fin,fr,36,8
+La bande sonore est magnifique.,positive,fr,music,extended_dataset,2026-04-04 23:53:20,179,La bande sonore est magnifique.,La bande sonore est magnifique,fr,31,5
+Le meilleur film de l'année sans aucun doute.,positive,fr,overall,extended_dataset,2026-04-04 23:53:20,180,Le meilleur film de l année sans aucun doute.,Le meilleur film de l année sans aucun doute,fr,45,9
+"Film terrible, je ne recommande pas.",negative,fr,overall,extended_dataset,2026-04-04 23:53:20,181,"Film terrible, je ne recommande pas.",Film terrible je ne recommande pas,fr,36,6
+Scénario ennuyeux et prévisible.,negative,fr,plot,extended_dataset,2026-04-04 23:53:20,182,Scénario ennuyeux et prévisible.,Scénario ennuyeux et prévisible,fr,32,4
+"Les acteurs jouent mal, aucune émotion.",negative,fr,acting,extended_dataset,2026-04-04 23:53:20,183,"Les acteurs jouent mal, aucune émotion.",Les acteurs jouent mal aucune émotion,fr,39,6
+Trop long et ennuyeux. J'ai failli m'endormir.,negative,fr,pacing,extended_dataset,2026-04-04 23:53:20,184,Trop long et ennuyeux. J ai failli m endormir.,Trop long et ennuyeux J ai failli m endormir,fr,46,9
+Les effets spéciaux sont médiocres.,negative,fr,effects,extended_dataset,2026-04-04 23:53:20,185,Les effets spéciaux sont médiocres.,Les effets spéciaux sont médiocres,fr,35,5
+Une déception totale. Perte de temps.,negative,fr,overall,extended_dataset,2026-04-04 23:53:20,186,Une déception totale. Perte de temps.,Une déception totale Perte de temps,fr,37,6
+Le dialogue est mauvais et peu naturel.,negative,fr,script,extended_dataset,2026-04-04 23:53:20,187,Le dialogue est mauvais et peu naturel.,Le dialogue est mauvais et peu naturel,fr,39,7
+"Film surévalué, pas à la hauteur des attentes.",negative,fr,overall,extended_dataset,2026-04-04 23:53:20,188,"Film surévalué, pas à la hauteur des attentes.",Film surévalué pas à la hauteur des attentes,fr,46,8
+La fin gâche tout le film.,negative,fr,story,extended_dataset,2026-04-04 23:53:20,189,La fin gâche tout le film.,La fin gâche tout le film,fr,26,6
+Scénario confus et mal écrit.,negative,fr,script,extended_dataset,2026-04-04 23:53:20,190,Scénario confus et mal écrit.,Scénario confus et mal écrit,fr,29,5
+"C'était correct, rien d'extraordinaire.",neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,191,"C était correct, rien d extraordinaire.",C était correct rien d extraordinaire,fr,39,6
+Film moyen avec quelques bons moments.,neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,192,Film moyen avec quelques bons moments.,Film moyen avec quelques bons moments,fr,38,6
+Pas mal mais pas génial non plus.,neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,193,Pas mal mais pas génial non plus.,Pas mal mais pas génial non plus,fr,33,7
+"Certaines scènes sont bonnes, d'autres moins.",neutral,fr,mixed,extended_dataset,2026-04-04 23:53:20,194,"Certaines scènes sont bonnes, d autres moins.",Certaines scènes sont bonnes d autres moins,fr,45,7
+Un film correct sans plus.,neutral,fr,overall,extended_dataset,2026-04-04 23:53:20,195,Un film correct sans plus.,Un film correct sans plus,fr,26,5
+¡Película increíble! La mejor del año.,positive,es,overall,extended_dataset,2026-04-04 23:53:20,196,Película increíble! La mejor del año.,Película increíble La mejor del año,es,37,6
+Actuación brillante y historia fascinante.,positive,es,acting,extended_dataset,2026-04-04 23:53:20,197,Actuación brillante y historia fascinante.,Actuación brillante y historia fascinante,es,42,5
+Los efectos especiales son impresionantes.,positive,es,effects,extended_dataset,2026-04-04 23:53:20,198,Los efectos especiales son impresionantes.,Los efectos especiales son impresionantes,es,42,5
+Una obra maestra del cine contemporáneo.,positive,es,overall,extended_dataset,2026-04-04 23:53:20,199,Una obra maestra del cine contemporáneo.,Una obra maestra del cine contemporáneo,es,40,6
+"La fotografía es hermosa, cada escena es arte.",positive,es,cinematography,extended_dataset,2026-04-04 23:53:20,200,"La fotografía es hermosa, cada escena es arte.",La fotografía es hermosa cada escena es arte,es,46,8
+Historia emotiva que te hace llorar.,positive,es,story,extended_dataset,2026-04-04 23:53:20,201,Historia emotiva que te hace llorar.,Historia emotiva que te hace llorar,es,36,6
+"El guión es perfecto, diálogos naturales.",positive,es,script,extended_dataset,2026-04-04 23:53:20,202,"El guión es perfecto, diálogos naturales.",El guión es perfecto diálogos naturales,es,41,6
+Actuación excepcional del protagonista.,positive,es,acting,extended_dataset,2026-04-04 23:53:20,203,Actuación excepcional del protagonista.,Actuación excepcional del protagonista,es,39,4
+Una película que no te puedes perder.,positive,es,overall,extended_dataset,2026-04-04 23:53:20,204,Una película que no te puedes perder.,Una película que no te puedes perder,es,37,7
+La banda sonora es maravillosa.,positive,es,music,extended_dataset,2026-04-04 23:53:20,205,La banda sonora es maravillosa.,La banda sonora es maravillosa,es,31,5
+"Película horrible, no la recomiendo.",negative,es,overall,extended_dataset,2026-04-04 23:53:20,206,"Película horrible, no la recomiendo.",Película horrible no la recomiendo,es,36,5
+Aburrida y mal actuada.,negative,es,overall,extended_dataset,2026-04-04 23:53:20,207,Aburrida y mal actuada.,Aburrida y mal actuada,es,23,4
+El guión es predecible y sin originalidad.,negative,es,script,extended_dataset,2026-04-04 23:53:20,208,El guión es predecible y sin originalidad.,El guión es predecible y sin originalidad,es,42,7
+"Los actores actúan muy mal, sin emoción.",negative,es,acting,extended_dataset,2026-04-04 23:53:20,209,"Los actores actúan muy mal, sin emoción.",Los actores actúan muy mal sin emoción,es,40,7
+Demasiado larga y aburrida.,negative,es,pacing,extended_dataset,2026-04-04 23:53:20,210,Demasiado larga y aburrida.,Demasiado larga y aburrida,es,27,4
+Los efectos especiales son baratos y falsos.,negative,es,effects,extended_dataset,2026-04-04 23:53:20,211,Los efectos especiales son baratos y falsos.,Los efectos especiales son baratos y falsos,es,44,7
+Una decepción total. Pérdida de tiempo.,negative,es,overall,extended_dataset,2026-04-04 23:53:20,212,Una decepción total. Pérdida de tiempo.,Una decepción total Pérdida de tiempo,es,39,6
+El final arruina toda la película.,negative,es,story,extended_dataset,2026-04-04 23:53:20,213,El final arruina toda la película.,El final arruina toda la película,es,34,6
+"Película sobrevalorada, no vale la pena.",negative,es,overall,extended_dataset,2026-04-04 23:53:20,214,"Película sobrevalorada, no vale la pena.",Película sobrevalorada no vale la pena,es,40,6
+Trama confusa y mal desarrollada.,negative,es,plot,extended_dataset,2026-04-04 23:53:20,215,Trama confusa y mal desarrollada.,Trama confusa y mal desarrollada,es,33,5
+"Estuvo bien, nada especial.",neutral,es,overall,extended_dataset,2026-04-04 23:53:20,216,"Estuvo bien, nada especial.",Estuvo bien nada especial,es,27,4
+Película promedio con algunos momentos buenos.,neutral,es,overall,extended_dataset,2026-04-04 23:53:20,217,Película promedio con algunos momentos buenos.,Película promedio con algunos momentos buenos,es,46,6
+"Ni buena ni mala, simplemente normal.",neutral,es,overall,extended_dataset,2026-04-04 23:53:20,218,"Ni buena ni mala, simplemente normal.",Ni buena ni mala simplemente normal,it,37,6
+"Algunas partes son buenas, otras no tanto.",neutral,es,mixed,extended_dataset,2026-04-04 23:53:20,219,"Algunas partes son buenas, otras no tanto.",Algunas partes son buenas otras no tanto,es,42,7
+Una película correcta sin más.,neutral,es,overall,extended_dataset,2026-04-04 23:53:20,220,Una película correcta sin más.,Una película correcta sin más,es,30,5
+This movie is absolutely amazing! Best film I've seen this year.,positive,en,,sample_data,2026-04-04 23:48:37,221,This movie is absolutely amazing! Best film I ve seen this year.,This movie is absolutely amazing Best film I ve seen this year,en,64,12
+Great acting and wonderful storyline. Highly recommended!,positive,en,,sample_data,2026-04-04 23:48:37,222,Great acting and wonderful storyline. Highly recommended!,Great acting and wonderful storyline Highly recommended,en,57,7
+Terrible movie. Waste of time and money.,negative,en,,sample_data,2026-04-04 23:48:37,223,Terrible movie. Waste of time and money.,Terrible movie Waste of time and money,en,40,7
+The plot was confusing and the acting was poor.,negative,en,,sample_data,2026-04-04 23:48:37,224,The plot was confusing and the acting was poor.,The plot was confusing and the acting was poor,en,47,9
+"It was okay, nothing special but not bad either.",neutral,en,,sample_data,2026-04-04 23:48:37,225,"It was okay, nothing special but not bad either.",It was okay nothing special but not bad either,en,48,9
+"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",positive,vi,,sample_data,2026-04-04 23:48:37,226,"Phim hay quá! Diễn xuất tuyệt vời, kịch bản hấp dẫn.",Phim hay quá Diễn xuất tuyệt vời kịch bản hấp dẫn,vi,52,11
+"Bộ phim xuất sắc, đáng xem nhất năm nay.",positive,vi,,sample_data,2026-04-04 23:48:37,227,"Bộ phim xuất sắc, đáng xem nhất năm nay.",Bộ phim xuất sắc đáng xem nhất năm nay,vi,40,9
+"Phim dở tệ, lãng phí tiền và thời gian.",negative,vi,,sample_data,2026-04-04 23:48:37,228,"Phim dở tệ, lãng phí tiền và thời gian.",Phim dở tệ lãng phí tiền và thời gian,vi,39,9
+"Nội dung nhàm chán, diễn xuất kém.",negative,vi,,sample_data,2026-04-04 23:48:37,229,"Nội dung nhàm chán, diễn xuất kém.",Nội dung nhàm chán diễn xuất kém,vi,34,7
+"Phim bình thường, không có gì đặc biệt.",neutral,vi,,sample_data,2026-04-04 23:48:37,230,"Phim bình thường, không có gì đặc biệt.",Phim bình thường không có gì đặc biệt,vi,39,8
+Film magnifique! Les acteurs sont excellents.,positive,fr,,sample_data,2026-04-04 23:48:37,231,Film magnifique! Les acteurs sont excellents.,Film magnifique Les acteurs sont excellents,fr,45,6
+Un chef-d'œuvre du cinéma moderne.,positive,fr,,sample_data,2026-04-04 23:48:37,232,Un chef-d uvre du cinéma moderne.,Un chef d uvre du cinéma moderne,fr,33,6
+"Film terrible, je ne recommande pas.",negative,fr,,sample_data,2026-04-04 23:48:37,233,"Film terrible, je ne recommande pas.",Film terrible je ne recommande pas,fr,36,6
+Scénario ennuyeux et prévisible.,negative,fr,,sample_data,2026-04-04 23:48:37,234,Scénario ennuyeux et prévisible.,Scénario ennuyeux et prévisible,fr,32,4
+"C'était correct, rien d'extraordinaire.",neutral,fr,,sample_data,2026-04-04 23:48:37,235,"C était correct, rien d extraordinaire.",C était correct rien d extraordinaire,fr,39,6
+¡Película increíble! La mejor del año.,positive,es,,sample_data,2026-04-04 23:48:37,236,Película increíble! La mejor del año.,Película increíble La mejor del año,es,37,6
+Actuación brillante y historia fascinante.,positive,es,,sample_data,2026-04-04 23:48:37,237,Actuación brillante y historia fascinante.,Actuación brillante y historia fascinante,es,42,5
+"Película horrible, no la recomiendo.",negative,es,,sample_data,2026-04-04 23:48:37,238,"Película horrible, no la recomiendo.",Película horrible no la recomiendo,es,36,5
+Aburrida y mal actuada.,negative,es,,sample_data,2026-04-04 23:48:37,239,Aburrida y mal actuada.,Aburrida y mal actuada,es,23,4
+"Estuvo bien, nada especial.",neutral,es,,sample_data,2026-04-04 23:48:37,240,"Estuvo bien, nada especial.",Estuvo bien nada especial,es,27,4

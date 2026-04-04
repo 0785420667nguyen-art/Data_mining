@@ -1,0 +1,17 @@
+# Core dependencies
+pandas>=1.5.0
+
+# Data processing
+langdetect>=1.0.7
+
+# Web scraping (optional)
+beautifulsoup4>=4.9.0
+requests>=2.25.0
+
+# Dataset download (optional)
+# datasets>=2.0.0
+
+# Sentiment analysis (sẽ dùng ở bước sau)
+# pyabsa>=2.0.0
+# transformers>=4.30.0
+# scikit-learn>=1.0.0

@@ -73,7 +73,7 @@ Theo yêu cầu của môn học, project được chia thành 2 giai đoạn:
 
 ```bash
 pip install -r requirements.txt
-````
+```
 
 ### 2. Khởi tạo dữ liệu
 

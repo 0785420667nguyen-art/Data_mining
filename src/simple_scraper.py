@@ -4,8 +4,8 @@ Crawl review từ các trang web công khai
 """
 import requests
 from bs4 import BeautifulSoup
-import pandas as pd
 from datetime import datetime
+import pandas as pd
 import time
 import os
 
@@ -63,7 +63,7 @@ def scrape_imdb_reviews(movie_id='tt0111161', max_reviews=50):
                             'language': 'en',
                             'source': 'IMDB'
                         })
-                except Exception as e:
+                except Exception:
                     continue
             
             print(f"✓ Đã scrape {len(reviews)} reviews")
@@ -112,6 +112,8 @@ def save_scraped_data(reviews, filename=None):
     """
     Lưu dữ liệu đã scrape
     """
+    os.makedirs('data/raw', exist_ok=True)
+    
     if not reviews:
         print("Không có dữ liệu để lưu!")
         return
@@ -158,7 +160,7 @@ def main():
         print("\n✓ Hoàn thành!")
     else:
         print("\n✗ Không scrape được dữ liệu")
-        print("Gợi ý: Dùng download_dataset.py để lấy dữ liệu có sẵn")
-
+        print("Gợi ý: Thử lại sau hoặc dùng nguồn dữ liệu khác như OpenML.")
+        
 if __name__ == '__main__':
     main()

@@ -8,10 +8,16 @@ langdetect>=1.0.7
 beautifulsoup4>=4.9.0
 requests>=2.25.0
 
+# Model training and evaluation
+scikit-learn>=1.0.0
+joblib>=1.2.0
+
+# OpenML dataset loading (optional)
+openml>=0.14.0
+
 # Dataset download (optional)
 # datasets>=2.0.0
 
 # Sentiment analysis (sẽ dùng ở bước sau)
 # pyabsa>=2.0.0
 # transformers>=4.30.0
-# scikit-learn>=1.0.0
